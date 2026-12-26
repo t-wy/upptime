@@ -4,17 +4,17 @@
     "url": "https://twy.name/",
     "icon": "https://icons.duckduckgo.com/ip3/twy.name.ico",
     "slug": "twy-tools",
-    "status": "down",
-    "uptime": "99.91%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
+    "status": "up",
+    "uptime": "99.90%",
+    "uptimeDay": "99.92%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.82%",
-    "uptimeYear": "99.91%",
-    "time": 1889,
-    "timeDay": 1074,
-    "timeWeek": 961,
-    "timeMonth": 1072,
-    "timeYear": 1889,
+    "uptimeYear": "99.90%",
+    "time": 1887,
+    "timeDay": 1082,
+    "timeWeek": 977,
+    "timeMonth": 1073,
+    "timeYear": 1887,
     "dailyMinutesDown": {
       "2026-02-19": 111,
       "2026-04-27": 140,
@@ -22,7 +22,7 @@
       "2026-07-10": 36,
       "2026-11-13": 16,
       "2026-12-16": 78,
-      "2026-12-26": 0
+      "2026-12-26": 1
     }
   },
   {
