@@ -29,19 +29,19 @@
     "url": "http://api1.twy.name/",
     "icon": "https://icons.duckduckgo.com/ip3/api1.twy.name.ico",
     "slug": "api-1",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 330,
-    "timeDay": 264,
-    "timeWeek": 313,
-    "timeMonth": 323,
+    "timeDay": 339,
+    "timeWeek": 325,
+    "timeMonth": 326,
     "timeYear": 330,
     "dailyMinutesDown": {
-      "2026-12-28": 0
+      "2026-12-28": 1
     }
   },
   {
